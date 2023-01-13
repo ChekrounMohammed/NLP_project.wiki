@@ -99,3 +99,9 @@ L'image est ouverte dans `http://localhost:8081/`
 
 ![image](https://user-images.githubusercontent.com/86720032/212376964-3881df5a-731d-45b2-800a-2c0eda63ae10.png)
 
+# Test de l'interface 
+
+![image](https://user-images.githubusercontent.com/86720032/212398732-4850c7f5-c20c-403f-b615-450fb72cd120.png)
+
+
+
